@@ -1,10 +1,8 @@
 # St. Lawrence — FS25 series mod list
 
-Baseline: 4 December 2026 · PC · 374 community mods (including map) + 9 official DLC packs.
+Updated: 6 December 2026 · PC · 360 community mods (including map) + 9 official DLC packs = 369 active entries.
 
-This list records enabled content from the savegame, not necessarily equipment already purchased. Versions are the recorded installed versions. Most links are ModHub searches, not verified individual download pages; check the author and mod ID before downloading. DLC links lead to the official catalogue. Some equipment offers enhanced configurations; the series generally uses realistic options, with selected gameplay exceptions.
-
-## Contents
+Verified against the in-game save after Episode 1 cleanup. Installed versions are listed. Most links are ModHub searches, not individually verified download pages. An em dash indicates unavailable author metadata. See [DLC](DLC.md), [changelog](CHANGELOG.md) and [gameplay guidelines](RULES.md).
 
 ## Map (1)
 
@@ -22,9 +20,9 @@ This list records enabled content from the savegame, not necessarily equipment a
 | Mercedes-Benz Trucks Pack | GIANTS Software | 1.3.0.0 | [DLC catalogue](https://www.farming-simulator.com/dlc.php?lang=en&country=gb) |
 | NEXAT Pack | GIANTS Software | 1.3.1.0 | [DLC catalogue](https://www.farming-simulator.com/dlc.php?lang=en&country=gb) |
 | Plains & Prairies Pack | GIANTS Software | 1.4.0.0 | [DLC catalogue](https://www.farming-simulator.com/dlc.php?lang=en&country=gb) |
+| Precision Farming | GIANTS Software | 1.5.2.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Precision+Farming) |
 | SKY Agriculture Pack | GIANTS Software | 1.1.0.0 | [DLC catalogue](https://www.farming-simulator.com/dlc.php?lang=en&country=gb) |
 | Vredo Pack | GIANTS Software | 1.2.0.0 | [DLC catalogue](https://www.farming-simulator.com/dlc.php?lang=en&country=gb) |
-| Precision Farming | GIANTS Software | 1.5.2.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Precision+Farming) |
 
 ## Gameplay, utilities and uncategorized (56)
 
@@ -36,7 +34,6 @@ This list records enabled content from the savegame, not necessarily equipment a
 | Advanced Silage Types | ModdingAssociation - Tidde | 1.4.0.1 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Advanced+Silage+Types) |
 | All The Ground Textures Ingame | modelleicher (Farming Agency) | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=All+The+Ground+Textures+Ingame) |
 | Animal Food Overview | Fetty42 | 1.1.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Animal+Food+Overview) |
-| Automatic Milk Distribution | Śmiechu Modding | 1.1.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Automatic+Milk+Distribution) |
 | Bank Balance Earns Interest | Evan Kirsch | 1.2.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Bank+Balance+Earns+Interest) |
 | Better Context Actions | Achimobil | 1.2.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Better+Context+Actions) |
 | Bunker Silo HUD | XPModder | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Bunker+Silo+HUD) |
@@ -64,6 +61,7 @@ This list records enabled content from the savegame, not necessarily equipment a
 | More Missions | Achimobil | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=More+Missions) |
 | Move Husbandry Animals | GtX | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Move+Husbandry+Animals) |
 | PerfectEdge | olaf.tnt | 1.1.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=PerfectEdge) |
+| Placeable Ramp | — | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Placeable%20Ramp) |
 | Precision Track | Lobo47 | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Precision+Track) |
 | Real Mower | kenny456 | 1.1.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Real+Mower) |
 | RealClock Mod | VertexDezign and Slivicon | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=RealClock+Mod) |
@@ -117,7 +115,7 @@ This list records enabled content from the savegame, not necessarily equipment a
 | Valtra N Series | GIANTS Software | 1.0.0.1 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Valtra+N+Series) |
 | Volvo Pack | GIANTS Software | 1.0.0.1 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Volvo+Pack) |
 
-## Machinery, vehicles and equipment (181)
+## Machinery, vehicles and equipment (180)
 
 | Mod | Author | Version | Link |
 |---|---|---|---|
@@ -126,7 +124,6 @@ This list records enabled content from the savegame, not necessarily equipment a
 | Amazone AW 7800 | Agrar Design Austria | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Amazone+AW+7800) |
 | Amazone D8-30 | Puszkap | 2.0.0.1 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Amazone+D8-30) |
 | Amazone ZA-V 3200 | 76-Max | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Amazone+ZA-V+3200) |
-| Amazone Zats 6000 Multispreader | MackTrucker921 | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Amazone+Zats+6000+Multispreader) |
 | Bale Autoload Pack | [Weekend Farmers] Amarok-10 | 1.2.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Bale+Autoload+Pack) |
 | Betimax RDS 7500 | Onur Emre | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Betimax+RDS+7500) |
 | BIO3G Pack | Univers Simu Modding | 1.0.0.1 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=BIO3G+Pack) |
@@ -190,6 +187,7 @@ This list records enabled content from the savegame, not necessarily equipment a
 | Joskin Betimax RDS 7500 | Lamai | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Joskin+Betimax+RDS+7500) |
 | Joskin TR270C3 | Duysens-Agri,Tomi | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Joskin+TR270C3) |
 | Knoche Crossmax 300 | Poly Paul | 1.0.0.1 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Knoche+Crossmax+300) |
+| Köckerling Jockey 600 | ARM-Team | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=K%C3%B6ckerling+Jockey+600) |
 | Komatsu 951 | Oscar_8599 | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Komatsu+951) |
 | Komatsu Harvester 911 | GIANTS Software | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Komatsu+Harvester+911) |
 | KRONE ActiveMow Pack | Agrar Design Austria | 2.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=KRONE+ActiveMow+Pack) |
@@ -208,7 +206,6 @@ This list records enabled content from the savegame, not necessarily equipment a
 | Kverneland Exacta EL Pack | BayernGamers | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Kverneland+Exacta+EL+Pack) |
 | Kverneland Monopill E-Drive II 24 | Hispano | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Kverneland+Monopill+E-Drive+II+24) |
 | Kverneland Taarup 8460 | Puszkap | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Kverneland+Taarup+8460) |
-| Köckerling Jockey 600 | ARM-Team | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=K%C3%B6ckerling+Jockey+600) |
 | Landoll 7431VT 33FT | Bcbuhler | 1.0.1.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Landoll+7431VT+33FT) |
 | Landstal Machines Pack | JMZ, Landstal | 1.0.0.1 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Landstal+Machines+Pack) |
 | Liebherr R960 | kenny456 | 1.1.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Liebherr+R960) |
@@ -261,7 +258,6 @@ This list records enabled content from the savegame, not necessarily equipment a
 | Ozdoken Rotokul 620 | KRKZ-modding, Ozdoken A.S. | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Ozdoken+Rotokul+620) |
 | Ozen Is Stone Collector | KRKZ-modding, Özeniş LTD. ŞTİ. | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Ozen+Is+Stone+Collector) |
 | Pack Of Balers With Windrower | Hispano | 2.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Pack+Of+Balers+With+Windrower) |
-| Palfinger FLC-253 Pack | Blacksheep Modding | 1.0.0.3 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Palfinger+FLC-253+Pack) |
 | Ponsse Forwarder Pack | HR Forst und Fahrzeugbau | 1.0.0.2 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Ponsse+Forwarder+Pack) |
 | Ponsse Forwarder Trailer | HR Forst und Fahrzeugbau | 1.0.0.2 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Ponsse+Forwarder+Trailer) |
 | Portable Service Kit | w33zl | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Portable+Service+Kit) |
@@ -269,6 +265,7 @@ This list records enabled content from the savegame, not necessarily equipment a
 | Pöttinger NOVA-/EUROCAT Pack | Agrar Design Austria | 1.0.0.1 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=P%C3%B6ttinger+NOVA-%2FEUROCAT+Pack) |
 | Pöttinger Novacat A10 Cross Flow + 301 AM ED Pro | Despo93 | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=P%C3%B6ttinger+Novacat+A10+Cross+Flow+%2B+301+AM+ED+Pro) |
 | Pöttinger Novacat Reverse Pack | ValhallaModding | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=P%C3%B6ttinger+Novacat+Reverse+Pack) |
+| Quicke Q8M | — | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Quicke%20Q8M) |
 | Riberi RS100RB | SMI Modding Team | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Riberi+RS100RB) |
 | Roller 2.1 | Puszkap | 1.0.0.1 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Roller+2.1) |
 | Rolmako SpringExpert | JMZ | 1.0.0.1 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Rolmako+SpringExpert) |
@@ -296,19 +293,21 @@ This list records enabled content from the savegame, not necessarily equipment a
 | Unia Forma 2 | Przemek23433 | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Unia+Forma+2) |
 | Unia PL 6 | Przemek23433 | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Unia+PL+6) |
 | Unia Roller 2.5 | Puszkap | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Unia+Roller+2.5) |
+| Väderstad Tempo L16 | Hispano | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=V%C3%A4derstad+Tempo+L16) |
 | Vegniek Hunter 600 | Dutch Modding Inc | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Vegniek+Hunter+600) |
 | Vicon FastBale | GIANTS Software | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Vicon+FastBale) |
-| Väderstad Tempo L16 | Hispano | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=V%C3%A4derstad+Tempo+L16) |
 | Warfama N218 | KoPi | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Warfama+N218) |
 | Winch Attachment | P555_DigitalDesign | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Winch+Attachment) |
 | WM-185 Mower | Aaa modding | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=WM-185+Mower) |
 
-## Animal husbandry (26)
+## Animal husbandry (25)
 
 | Mod | Author | Version | Link |
 |---|---|---|---|
 | Beehives Pack | Zoli708 | 1.0.0.1 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Beehives+Pack) |
 | Chicken Barn Large | Lostgamer/Vergamini Modding/Granjeiro | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Chicken+Barn+Large) |
+| Chicken Coop Pack | — | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Chicken%20Coop%20Pack) |
+| Chicken Shelter | — | 1.0.0.1 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Chicken%20Shelter) |
 | Cow Farm Pack | Kamilos0397 | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Cow+Farm+Pack) |
 | Cowshed 3+0 | [DMI]20mmNormandy | 1.2.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Cowshed+3%2B0) |
 | Cowshed Pack | [DMI]20mmNormandy | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Cowshed+Pack) |
@@ -316,12 +315,9 @@ This list records enabled content from the savegame, not necessarily equipment a
 | Dog House With Decoration | GuiLaum | 1.0.0.1 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Dog+House+With+Decoration) |
 | Fenceless Pastures | CookieModster | 1.1.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Fenceless+Pastures) |
 | Garage With Cowshed | Mr.BuBeR | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Garage+With+Cowshed) |
-| Hoermann Animals Pack | MISSYB | 1.6.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Hoermann+Animals+Pack) |
-| Home Made Chicken Coop | Deathspledge | 1.0.0.1 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Home+Made+Chicken+Coop) |
 | Medium Pig Shed | gamerhzsFsh | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Medium+Pig+Shed) |
 | More Honey Pallet Spawner Options | MrHector | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=More+Honey+Pallet+Spawner+Options) |
 | Old German Barn Pack | [DLS]Tines | 1.0.1.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Old+German+Barn+Pack) |
-| Outdoor Chicken Coop | The Lort | 1.1.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Outdoor+Chicken+Coop) |
 | Pack Of Beehives | BarT | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Pack+Of+Beehives) |
 | Pigsty And Garage Package | Roger | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Pigsty+And+Garage+Package) |
 | Selfmade CowShed | Didek96 | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Selfmade+CowShed) |
@@ -334,27 +330,20 @@ This list records enabled content from the savegame, not necessarily equipment a
 | Sheep Small Barn | Maca | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Sheep+Small+Barn) |
 | US Cow Barn With Milk | Smety | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=US+Cow+Barn+With+Milk) |
 
-## Productions (15)
+## Productions (8)
 
 | Mod | Author | Version | Link |
 |---|---|---|---|
 | Autoloading Wood Pack | Lets be having moo | 1.1.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Autoloading+Wood+Pack) |
 | Composter | [BFM] Nightmare | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Composter) |
 | Composter | IllGib | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Composter) |
-| Fermenter Dryer And TMR Mixer | BourCig | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Fermenter+Dryer+And+TMR+Mixer) |
 | Grass Fermentation Silage Silo | Two Bit Modding | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Grass+Fermentation+Silage+Silo) |
-| Hay And Silage Production | Biggins | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Hay+And+Silage+Production) |
 | Hay Dryer | Fra-Cassés Modding | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Hay+Dryer) |
 | Hay Storage And Ventilation | Austria Modding | 1.1.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Hay+Storage+And+Ventilation) |
-| Haystack Fermenter And Dryer | NazzaB82 | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Haystack+Fermenter+And+Dryer) |
-| Industrial Sawmill | GMNGjoy | 1.1.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Industrial+Sawmill) |
-| Logistics Distribution Center | Anthicz | 1.0.0.1 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Logistics+Distribution+Center) |
 | Orchards And Greenhouses | MrHector | 1.0.2.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Orchards+And+Greenhouses) |
 | Small Dairy | Roger | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Small+Dairy) |
-| Small Sawmill | The Lort | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Small+Sawmill) |
-| TMR Wooden Mixing Station | NazzaB82 | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=TMR+Wooden+Mixing+Station) |
 
-## Buildings, storage and farm facilities (70)
+## Buildings, storage and farm facilities (65)
 
 | Mod | Author | Version | Link |
 |---|---|---|---|
@@ -390,28 +379,23 @@ This list records enabled content from the savegame, not necessarily equipment a
 | Metal Open Shed | ikas | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Metal+Open+Shed) |
 | Mobile Home | Maca | 1.0.0.1 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Mobile+Home) |
 | Modern Shed | ModdingAssociation - Katsuo | 1.0.0.2 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Modern+Shed) |
-| Multifruit And Liquid Silo | raulycristi1 [VSR Modding Sur] | 1.0.0.0 | [ModHub page](https://www.farming-simulator.com/mod.php?mod_id=303516&title=fs2025) |
 | Old Farm House | ikas | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Old+Farm+House) |
 | Old Polish Garage | Sienek | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Old+Polish+Garage) |
 | Old Shed | [DMI]20mmNormandy | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Old+Shed) |
 | Old Sheds | Agrogaatti | 1.0.1.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Old+Sheds) |
 | Old Storage Shed | Blacksheep Modding | 1.0.0.2 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Old+Storage+Shed) |
 | Old Time Shed Pack | Zero Oito | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Old+Time+Shed+Pack) |
-| Package Mega Silo | Lostgamer | 1.1.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Package+Mega+Silo) |
 | Pallet And Bale Storage | OmaTana | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Pallet+And+Bale+Storage) |
 | Pallet Storage | BlackPanter Modding | 1.0.1.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Pallet+Storage) |
 | Placeable Hedges | ModdingAssociation - Katsuo | 1.1.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Placeable+Hedges) |
-| Placeable Ramp | Pisty \| Vanquish081 | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Placeable+Ramp) |
 | Polish Shed Pack | Blodisgo,0NetRex0 | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Polish+Shed+Pack) |
 | Sell Everything | Schultz Modding | 1.0.0.2 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Sell+Everything) |
-| Selling Buying Stations | Anthicz | 1.0.0.4 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Selling+Buying+Stations) |
 | Shed | RLSF | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Shed) |
 | Shed For Machines | Betonowy Łukasz | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Shed+For+Machines) |
 | Shed Pack | [DMI]20mmNormandy | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Shed+Pack) |
 | Sheds and Storages | ModdingAssociation - Katsuo | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Sheds+and+Storages) |
 | Shelter and Storage | Modding Association - Nordfriese | 1.2.0.1 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Shelter+and+Storage) |
 | Slurry Storage Pack | [DMI]20mmNormandy | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Slurry+Storage+Pack) |
-| Small Bunker Silo Pack | Blodisgo,0NetRex0,Mario | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Small+Bunker+Silo+Pack) |
 | Small Garage With Workshop | ikas | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Small+Garage+With+Workshop) |
 | Small Hall | ikas | 1.0.0.1 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Small+Hall) |
 | Small Machine And Bale Shed | FSG Modding - FSG TAZ_MAN | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Small+Machine+And+Bale+Shed) |
