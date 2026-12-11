@@ -1,8 +1,8 @@
 # St. Lawrence — FS25 series mod list
 
-Updated: 6 December 2026 · PC · 360 community mods (including map) + 9 official DLC packs = 369 active entries.
+Updated: 11 December 2026 · PC · 359 community mods (including map) + 9 official DLC packs = 368 active entries.
 
-Verified against the in-game save after Episode 1 cleanup. Installed versions are listed. Most links are ModHub searches, not individually verified download pages. An em dash indicates unavailable author metadata. See [DLC](DLC.md), [changelog](CHANGELOG.md) and [gameplay guidelines](RULES.md).
+Verified against the savegame dated 11 December 2026. Installed versions are listed. Most links are ModHub searches, not individually verified download pages. An em dash indicates unavailable author metadata. See [DLC](DLC.md), [changelog](CHANGELOG.md) and [gameplay guidelines](RULES.md).
 
 ## Map (1)
 
@@ -14,22 +14,21 @@ Verified against the in-game save after Episode 1 cleanup. Installed versions ar
 
 | Mod | Author | Version | Link |
 |---|---|---|---|
-| Beans & Alpacas Expansion | GIANTS Software | 1.1.1.0 | [DLC catalogue](https://www.farming-simulator.com/dlc.php?lang=en&country=gb) |
+| Beans & Alpacas Expansion | GIANTS Software | 1.2.0.0 | [DLC catalogue](https://www.farming-simulator.com/dlc.php?lang=en&country=gb) |
 | Highlands Fishing Expansion | GIANTS Software | 1.6.0.0 | [DLC catalogue](https://www.farming-simulator.com/dlc.php?lang=en&country=gb) |
 | MacDon Pack | GIANTS Software | 1.2.0.0 | [DLC catalogue](https://www.farming-simulator.com/dlc.php?lang=en&country=gb) |
 | Mercedes-Benz Trucks Pack | GIANTS Software | 1.3.0.0 | [DLC catalogue](https://www.farming-simulator.com/dlc.php?lang=en&country=gb) |
 | NEXAT Pack | GIANTS Software | 1.3.1.0 | [DLC catalogue](https://www.farming-simulator.com/dlc.php?lang=en&country=gb) |
 | Plains & Prairies Pack | GIANTS Software | 1.4.0.0 | [DLC catalogue](https://www.farming-simulator.com/dlc.php?lang=en&country=gb) |
-| Precision Farming | GIANTS Software | 1.5.2.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Precision+Farming) |
-| SKY Agriculture Pack | GIANTS Software | 1.1.0.0 | [DLC catalogue](https://www.farming-simulator.com/dlc.php?lang=en&country=gb) |
+| Precision Farming | GIANTS Software | 1.5.3.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Precision+Farming) |
+| SKY Agriculture Pack | GIANTS Software | 1.2.0.0 | [DLC catalogue](https://www.farming-simulator.com/dlc.php?lang=en&country=gb) |
 | Vredo Pack | GIANTS Software | 1.2.0.0 | [DLC catalogue](https://www.farming-simulator.com/dlc.php?lang=en&country=gb) |
 
-## Gameplay, utilities and uncategorized (56)
+## Gameplay, utilities and uncategorized (54)
 
 | Mod | Author | Version | Link |
 |---|---|---|---|
 | Additional Field Info | yumi | 1.0.2.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Additional+Field+Info) |
-| Additional-Contracts | HappyLooser | 1.0.0.6 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Additional-Contracts) |
 | Adjust Pasture Fence | Fantomas11 | 1.0.0.1 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Adjust+Pasture+Fence) |
 | Advanced Silage Types | ModdingAssociation - Tidde | 1.4.0.1 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Advanced+Silage+Types) |
 | All The Ground Textures Ingame | modelleicher (Farming Agency) | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=All+The+Ground+Textures+Ingame) |
@@ -73,7 +72,6 @@ Verified against the in-game save after Episode 1 cleanup. Installed versions ar
 | Shop Refund | NYKK3 | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Shop+Refund) |
 | SIM Dashboard Interface | stryder-it | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=SIM+Dashboard+Interface) |
 | Special Offers | caslopper | 4.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Special+Offers) |
-| Start In Spring | FSClub-FIN | 1.1.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Start+In+Spring) |
 | Storage Dialog Plus | FSG Modding - DaVaR | 1.1.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Storage+Dialog+Plus) |
 | Tool Inclination Helper | Farmsim Tim (timmeey86) | 1.0.1.1 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Tool+Inclination+Helper) |
 | Trailer Axle Blocker | FSSA Modding Team | 1.0.0.1 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Trailer+Axle+Blocker) |
@@ -146,7 +144,7 @@ Verified against the in-game save after Episode 1 cleanup. Installed versions ar
 | Dalbo Grass Rollers Pack | Hispano | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Dalbo+Grass+Rollers+Pack) |
 | Dalbo Hydraflex 5.2 | Hydraulik | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Dalbo+Hydraflex+5.2) |
 | Dalbo MegaRoll 2430 | GIANTS Software | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Dalbo+MegaRoll+2430) |
-| Easy Development Controls | GtX | 1.2.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Easy+Development+Controls) |
+| Easy Development Controls | GtX | 1.2.0.1 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Easy+Development+Controls) |
 | Einboeck Aerostar-Exact 600 | Hispano | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Einboeck+Aerostar-Exact+600) |
 | ELHO Scorpio 710 Stone Picker | Blacksheep Modding | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=ELHO+Scorpio+710+Stone+Picker) |
 | EversAgro Pack | VertexDezign | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=EversAgro+Pack) |
@@ -330,7 +328,7 @@ Verified against the in-game save after Episode 1 cleanup. Installed versions ar
 | Sheep Small Barn | Maca | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Sheep+Small+Barn) |
 | US Cow Barn With Milk | Smety | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=US+Cow+Barn+With+Milk) |
 
-## Productions (8)
+## Productions (9)
 
 | Mod | Author | Version | Link |
 |---|---|---|---|
@@ -339,6 +337,7 @@ Verified against the in-game save after Episode 1 cleanup. Installed versions ar
 | Composter | IllGib | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Composter) |
 | Grass Fermentation Silage Silo | Two Bit Modding | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Grass+Fermentation+Silage+Silo) |
 | Hay Dryer | Fra-Cassés Modding | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Hay+Dryer) |
+| Haystack Fermenter And Dryer | — | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Haystack+Fermenter+And+Dryer) |
 | Hay Storage And Ventilation | Austria Modding | 1.1.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Hay+Storage+And+Ventilation) |
 | Orchards And Greenhouses | MrHector | 1.0.2.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Orchards+And+Greenhouses) |
 | Small Dairy | Roger | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Small+Dairy) |

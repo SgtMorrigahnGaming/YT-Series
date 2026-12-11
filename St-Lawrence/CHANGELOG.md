@@ -35,3 +35,11 @@
 - Small Bunker Silo Pack (`FS25_SmallSiloPack`)
 - Small Sawmill (`FS25_SmallSawmill`)
 - TMR Wooden Mixing Station (`FS25_TMR_Wooden_Mixing_Station`)
+
+## 2026-12-11 — Savegame update
+
+- 368 active entries: 359 community mods including map and 9 official DLC entries.
+- Removed Additional-Contracts (`FS25_AdditionalContracts`) after problematic rolling and other custom contracts.
+- Start In Spring (`FS25_startInSpring`) was used to start the career in March. For future careers, advance one month, save, then disable the mod before reloading; leaving it enabled caused repeated field resets and loss of planted crops in this series. It is now disabled. The affected grass was restored using Easy Development Controls and survived a save/reload.
+- Reinstated Haystack Fermenter And Dryer (`FS25_Dryer`, 1.0.0.0) for restricted surplus-grass fermentation only; see [rules](RULES.md).
+- Version updates: Beans & Alpacas Expansion 1.1.1.0 → 1.2.0.0; SKY Agriculture Pack 1.1.0.0 → 1.2.0.0; Precision Farming 1.5.2.0 → 1.5.3.0; Easy Development Controls 1.2.0.0 → 1.2.0.1.
