@@ -1,8 +1,8 @@
 # St. Lawrence — FS25 series mod list
 
-Updated: 11 December 2026 · PC · 359 community mods (including map) + 9 official DLC packs = 368 active entries.
+Updated: 28 December 2026 · PC · 369 community mods (including map) + 9 official DLC packs = 378 active entries.
 
-Verified against the savegame dated 11 December 2026. Installed versions are listed. Most links are ModHub searches, not individually verified download pages. An em dash indicates unavailable author metadata. See [DLC](DLC.md), [changelog](CHANGELOG.md) and [gameplay guidelines](RULES.md).
+Verified against the savegame dated 28 December 2026. Installed versions are listed. Most links are ModHub searches, not individually verified download pages. An em dash indicates unavailable author metadata. See [DLC](DLC.md), [changelog](CHANGELOG.md) and [gameplay guidelines](RULES.md).
 
 ## Map (1)
 
@@ -411,3 +411,24 @@ Verified against the savegame dated 11 December 2026. Installed versions are lis
 | Wooden House | Przemek 23433 | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Wooden+House) |
 | Wooden Shed | MA7Studio | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Wooden+Shed) |
 | Workshop | [DMI]20mmNormandy | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Workshop) |
+
+
+## Additional equipment and implement mods verified 28 December 2026
+
+These entries were enabled in the 28 December savegame and are included in the St. Lawrence inventory. Their inclusion reflects the series' equipment realism check; a mod also being used in another series does not automatically exclude it from St. Lawrence.
+
+| Mod | Author | Version | Link |
+|---|---|---|---|
+| Move Placeables Advanced | — | 2.4.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Move+Placeables+Advanced) |
+| Ponge SPX 816 | — | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Ponge+SPX+816) |
+| Stoll Frontloader Pack | — | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Stoll+Frontloader+Pack) |
+| Rau Unicorn 3 | — | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Rau+Unicorn+3) |
+| Massey Ferguson MF 1840 Baler | — | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Massey+Ferguson+MF+1840+Baler) |
+| Fortschritt E 303 Pack | — | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Fortschritt+E+303+Pack) |
+| SFMRK BZz-3 | — | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=SFMRK+BZz-3) |
+| Fendt Cargo Package | — | 1.1.0.1 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Fendt+Cargo+Package) |
+| Pöttinger HIT 47 N | — | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=P%C3%B6ttinger+HIT+47+N) |
+| Vence Tudo Panther 13000 | — | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Vence+Tudo+Panther+13000) |
+| John Deere Balers | — | 1.0.0.0 | [Search ModHub](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=John+Deere+Balers) |
+
+Removed from the active save since the previous inventory: Rearrange Placeables (`FS25_RearrangePlaceables`).
