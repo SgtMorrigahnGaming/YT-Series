@@ -43,3 +43,11 @@
 - Start In Spring (`FS25_startInSpring`) was used to start the career in March. For future careers, advance one month, save, then disable the mod before reloading; leaving it enabled caused repeated field resets and loss of planted crops in this series. It is now disabled. The affected grass was restored using Easy Development Controls and survived a save/reload.
 - Reinstated Haystack Fermenter And Dryer (`FS25_Dryer`, 1.0.0.0) for restricted surplus-grass fermentation only; see [rules](RULES.md).
 - Version updates: Beans & Alpacas Expansion 1.1.1.0 → 1.2.0.0; SKY Agriculture Pack 1.1.0.0 → 1.2.0.0; Precision Farming 1.5.2.0 → 1.5.3.0; Easy Development Controls 1.2.0.0 → 1.2.0.1.
+
+## 2026-12-28 — Savegame and mod inventory update
+
+- 378 active entries: 369 community mods including St. Lawrence, plus 9 official DLC entries.
+- Verified against the 28 December 2026 career savegame.
+- Added 11 enabled mods to the inventory: Move Placeables Advanced (`FS25_MovePlaceablesAdvanced`), Ponge SPX 816 (`FS25_PongeSPX`), Stoll Frontloader Pack (`FS25_StollFrontloaderPack`), Rau Unicorn 3 (`FS25_rauUnicorn3`), Massey Ferguson MF 1840 Baler (`FS25_MasseyFerguson_MF1840`), Fortschritt E 303 Pack (`FS25_E303_Pack`), SFMRK BZz-3 (`FS25_SFMR_BZz3`), Fendt Cargo Package (`FS25_FendtCargoPack`), Pöttinger HIT 47 N (`FS25_poettingerHIT47N`), Vence Tudo Panther 13000 (`FS25_VenceTudo_Panther13000`), John Deere Balers (`FS25_JDBalers`). These were intentionally enabled after passing the St. Lawrence equipment realism check, including mods also used by the Farming Like It's 1999 project.
+- Removed Rearrange Placeables (`FS25_RearrangePlaceables`).
+- Version updates: KRONE ActiveMow Pack 2.0.0.0 → 2.0.0.1; SIP Favorit 254 1.0.0.0 → 1.1.0.0.
